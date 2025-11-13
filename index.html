@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NovaTech — Smart Infrastructure for Tomorrow</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo-mark">N</div>
+        <div class="brand-text">
+          <h1>NovaTech</h1>
+          <span>Smart Infrastructure</span>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="#product">Products</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a class="btn-outline" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h2>Build smarter systems with NovaTech</h2>
+          <p class="lead">AI-driven infrastructure tools to automate operations, secure data, and accelerate delivery — all from one platform.</p>
+          <div class="hero-ctas">
+            <a class="btn-primary" href="#product">Get Started</a>
+            <a class="btn-ghost" href="#about">Learn More</a>
+          </div>
+
+          <ul class="trust">
+            <li>🚀 Trusted by startups & enterprises</li>
+            <li>🔒 SOC-ready security</li>
+          </ul>
+        </div>
+
+        <div class="hero-right">
+          <div class="mockup">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=6c8a7f9c0cfa3fbf2e6a0c6d569d2b2e" alt="dashboard mockup">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="product" class="products container">
+      <h3 class="section-title">Core Products</h3>
+      <p class="section-sub">Modular tools you can mix & match to power your workflows.</p>
+
+      <div class="cards">
+        <article class="card">
+          <h4>PulseAI</h4>
+          <p>Real-time observability and anomaly detection for distributed systems.</p>
+          <span class="tag">Telemetry</span>
+        </article>
+
+        <article class="card">
+          <h4>EdgeSync</h4>
+          <p>Lightweight sync engine for edge devices with offline-first support.</p>
+          <span class="tag">Edge</span>
+        </article>
+
+        <article class="card">
+          <h4>FlowOps</h4>
+          <p>Automate CI/CD pipelines with intelligent resource scheduling.</p>
+          <span class="tag">Automation</span>
+        </article>
+
+        <article class="card">
+          <h4>SecureCloud</h4>
+          <p>Unified secrets & policy manager for multi-cloud environments.</p>
+          <span class="tag">Security</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about container">
+      <div class="about-grid">
+        <div>
+          <h3>Why NovaTech?</h3>
+          <p>We combine simplicity and reliability: lightweight SDKs, clear SLAs, and tools your team can adopt in days — not months.</p>
+          <ul class="bullets">
+            <li>Modular APIs</li>
+            <li>AI-assisted insights</li>
+            <li>Enterprise-grade security</li>
+          </ul>
+        </div>
+        <div class="about-visual">
+          <div class="stat">
+            <strong>99.99%</strong>
+            <span>Uptime SLA</span>
+          </div>
+          <div class="stat">
+            <strong>50ms</strong>
+            <span>Avg. response time</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="pricing" class="cta container">
+      <div class="cta-inner">
+        <h3>Ready to supercharge your infra?</h3>
+        <p>Start a free trial or schedule a demo with our engineers.</p>
+        <div>
+          <a class="btn-primary" href="#contact">Start Free Trial</a>
+          <a class="btn-ghost" href="#contact">Schedule Demo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / FOOTER CTA -->
+    <section id="contact" class="contact container">
+      <h3>Get in touch</h3>
+      <p>Drop your email and our team will reach out within 1 business day.</p>
+      <form class="contact-form" action="#" onsubmit="return false;">
+        <input type="email" placeholder="you@company.com" required />
+        <button class="btn-primary" >Request Access </button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 NovaTech — Built for modern infra teams</p>
+      <p class="socials">Follow: <a href="#">Twitter</a> • <a href="#">LinkedIn</a></p>
+    </div>
+  </footer>
+
+<script>
+  // simple nav toggle for mobile
+  const toggle = document.querySelector('.nav-toggle');
+  const nav = document.querySelector('.nav');
+  toggle && toggle.addEventListener('click', () => {
+    nav.classList.toggle('open');
+  });
+</script>
+</body>
+</html>
